@@ -1,0 +1,3 @@
+{
+  "modid.solarisclient": "Solaris Client"
+}

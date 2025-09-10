@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "solarisclient",
+  "version": "${version}",
+  "name": "Solaris Client",
+  "description": "A Minecraft 1.21 Fabric mod.",
+  "authors": [
+    "Your Name"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/solarisclient/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.solarisclient.SolarisClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.7",
+    "fabric": "*",
+    "minecraft": "1.21",
+    "java": ">=21"
+  }
+}
